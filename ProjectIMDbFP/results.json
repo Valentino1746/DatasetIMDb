@@ -1,0 +1,36 @@
+{
+    "L": 25,
+    "NUM1": "Stats {sumS = 1989226.0, meanS = 1991.2172172172172, stdS = 23.297024844324177, medianS = 1999.0, minS = 1920.0, maxS = 2020.0}",
+    "NUM2": "Stats {sumS = 7941.700000000012, meanS = 7.949649649649661, stdS = 0.2754071087107852, medianS = 7.9, minS = 7.6, maxS = 9.3}",
+    "PAD_CHAR": "_",
+    "examples": [
+        {
+            "original": "The Shawshank Redemption",
+            "transformed": "THE SHAWSHANK REDEMPTION_"
+        },
+        {
+            "original": "The Godfather",
+            "transformed": "THE GODFATHER____________"
+        },
+        {
+            "original": "The Dark Knight",
+            "transformed": "THE DARK KNIGHT__________"
+        },
+        {
+            "original": "The Godfather: Part II",
+            "transformed": "THE GODFATHER: PART II___"
+        },
+        {
+            "original": "12 Angry Men",
+            "transformed": "12 ANGRY MEN_____________"
+        },
+        {
+            "original": "The Lord of the Rings: The Return of the King",
+            "transformed": "THE LORD OF THE RINGS: TH"
+        },
+        {
+            "original": "Pulp Fiction",
+            "transformed": "PULP FICTION_____________"
+        }
+    ]
+}
